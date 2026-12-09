@@ -1368,6 +1368,14 @@
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
       }
     },
+    "jeboaa/magic-globe": {
+      "name": "sihirli küre",
+      "description": "Uygulamaların, parmağınla çevirdiğin 3B bir kürede. Bırakınca öndeki uygulama ortaya gelir; açmak için 3 saniye içinde dokun.",
+      "source": {
+        "name": "magic globe",
+        "description": "Your apps on a 3D globe you spin with a finger. Let go and the front app comes to the middle; tap within 3 seconds to open it."
+      }
+    },
     "jenekf/clock": {
       "name": "piksel saat",
       "description": "Piksel tarzı saat: isteğe bağlı saniyeli SS:dd, tarih satırı ve yazı rengi seçimi",
