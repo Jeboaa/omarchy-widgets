@@ -1368,6 +1368,14 @@
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
       }
     },
+    "jeboaa/schumann": {
+      "name": "schumann rezonansı",
+      "description": "Schumann rezonansı izleyici: jeomanyetik aktivitenin (NOAA Kp) 3 günlük renkli piksel grafiği, anlamı ve Kp 4 ya da 5'i aşınca bildirim",
+      "source": {
+        "name": "schumann",
+        "description": "Schumann resonance tracker: a colorful pixel graph of geomagnetic activity (NOAA Kp) over 3 days, what it means, and a note when Kp crosses 4 or 5"
+      }
+    },
     "jenekf/clock": {
       "name": "piksel saat",
       "description": "Piksel tarzı saat: isteğe bağlı saniyeli SS:dd, tarih satırı ve yazı rengi seçimi",
