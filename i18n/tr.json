@@ -1368,6 +1368,14 @@
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
       }
     },
+    "jeboaa/pomodoro": {
+      "name": "pomodoro",
+      "description": "Tik tak eden metronomlu piksel sanatı pomodoro: süreyi oklarla ayarla, çalışırken tik tak eder, süre dolunca gong çalar",
+      "source": {
+        "name": "pomodoro",
+        "description": "Pixel-art pomodoro with a ticking metronome: set the time with the arrows, it ticks while it runs and rings a gong when the time is up"
+      }
+    },
     "jenekf/clock": {
       "name": "piksel saat",
       "description": "Piksel tarzı saat: isteğe bağlı saniyeli SS:dd, tarih satırı ve yazı rengi seçimi",
