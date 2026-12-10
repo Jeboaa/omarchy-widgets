@@ -2,7 +2,7 @@
 // The Tomsk station (sosrff.tsu.ru) has published no data since September 2025 and there is no live Schumann API,
 // so the graph shows the geomagnetic activity (NOAA's planetary Kp index) that drives disturbances in the Schumann signal.
 widget "schumann" {
-  meta { owl: 19; description: "Geomagnetic activity (NOAA Kp) over 3 days as a colorful pixel graph, what it may mean for the Schumann resonance, and a note when Kp crosses 4 or 5"; version: "1.0.1"; license: "MIT"; category: "world" }
+  meta { owl: 19; description: "Geomagnetic activity (NOAA Kp) over 3 days as a colorful pixel graph, what it may mean for the Schumann resonance, and a note when Kp crosses 4 or 5"; version: "1.1.0"; license: "MIT"; category: "world" }
   size: 8x6
   minSize: 4x5
   fps: modes.saver ? 10 : 20   // for the rightmost column's slow breathing
@@ -70,8 +70,9 @@ widget "schumann" {
     }
   }
 
-  source kp3 = http("https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json") every 30m json
+  source kp3 = http("https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json") every 10m json
   source kp1 = http("https://services.swpc.noaa.gov/json/planetary_k_index_1m.json") every 5m json
+  source clk = clock every 1m
 
   state slide = 0
   every 20s { slide = (slide + 1) % 2 }
@@ -80,6 +81,10 @@ widget "schumann" {
   let R = 24
   let hist = kp3 == null ? [] : drop(kp3, max(0, len(kp3) - (N - 1))).map(k => num(k.Kp, 0))
   let now = kp1 == null ? null : num(kp1[-1].estimated_kp, null)
+  // the time of the newest reading (NOAA writes UTC without a zone), shown in the phone's time; it turns
+  // yellow once it's over 20 minutes old, so a fetch that keeps failing shows
+  let at = kp1 == null ? null : parseTime(kp1[-1].time_tag, null, "UTC")
+  let stale = at != null && clk != null && clk - at > 1200
   let prev = kp3 == null ? null : num(kp3[-2].Kp, null)
   let bars = now == null ? hist : hist + [now]
   let pal = [#1a2bd6, #1f5cff, #1f9bff, #00d4ff, #00f0b0, #22e04a, #9cf000, #ffe600, #ffaa00, #ff5a00, #ff1f3d, #ff4fd8, #ffffff]
@@ -168,7 +173,7 @@ widget "schumann" {
       Spacer { weight: 1 }
       Text { text: str.source; font: mono; style: small; color: muted }
       Spacer { weight: 1 }
-      Text { text: str.nowLabel; font: mono; style: small; color: muted }
+      Text { text: at == null ? str.nowLabel : "${str.nowLabel} ${fmtTime(at, "HH:mm")}"; font: mono; style: small; color: stale ? yellow : muted }
     }
 
     Spacer { height: 4 }
