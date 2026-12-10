@@ -3866,6 +3866,14 @@
         "description": "Touch Tetris with theme colors, ghost pieces, seven-bag randomizer and saved best score"
       }
     },
+    "jeboaa/widget-control-center": {
+      "name": "widget kontrol merkezi",
+      "description": "Ana sayfadan kaldırılan widget'lar ve uygulamalar burada saklanır, tek dokunuşla istediğin sayfaya geri eklenir. Örnekleri de buradan ekle, istemediğini kalıcı olarak sil.",
+      "source": {
+        "name": "widget control center",
+        "description": "Widgets and apps taken off home wait here and go back to any page with one tap. Add the launcher's examples from here too, and delete what you don't want for good."
+      }
+    },
     "kkoder-cyclone/dispatcher": {
       "name": "görev yöneticisi",
       "description": "Başlatıcıdaki Linux süreçleri, belleğe veya CPU'ya göre: ad filtresi, CPU'yu yiyen süreç uyarısı, sonlandırma düğmeleri ve ajana sorma düğmesi.",
