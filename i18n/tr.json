@@ -4074,14 +4074,6 @@
         "description": "Touch Tetris with theme colors, ghost pieces, seven-bag randomizer and saved best score"
       }
     },
-    "jeboaa/kitap-kurdu": {
-      "name": "kitap kurdu",
-      "description": "PDF ve EPUB'ları e-mürekkep görünümünde okuyan hafif Linux okuyucusu Kitap Kurdu'yu açar; ilk açılışta GitHub'dan kurar",
-      "source": {
-        "name": "kitap-kurdu",
-        "description": "Opens Kitap Kurdu, a light e-ink style PDF and EPUB reader for Linux (GTK4), and installs it from GitHub on first use"
-      }
-    },
     "jeboaa/widget-control-center": {
       "name": "widget kontrol merkezi",
       "description": "Ana sayfadan kaldırılan widget'lar ve uygulamalar burada saklanır, tek dokunuşla istediğin sayfaya geri eklenir. Örnekleri de buradan ekle, istemediğini kalıcı olarak sil.",
