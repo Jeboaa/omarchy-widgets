@@ -1,5 +1,5 @@
 app "kitap-kurdu" {
-  meta { owl: 8; description: "Opens Kitap Kurdu, a light e-ink style PDF and EPUB reader for Linux (GTK4) with a Turkish interface, and installs it from GitHub on a tap"; version: "1.0.1"; license: "MIT"; category: "productivity" }
+  meta { owl: 8; description: "Opens Kitap Kurdu, a light e-ink style PDF and EPUB reader for Linux (GTK4) with a Turkish interface, and installs it from GitHub on a tap"; version: "1.0.2"; license: "MIT"; category: "productivity" }
   title: ""
   // Kitap Kurdu ("bookworm") is a GTK4 + Poppler program, not OWL: this app is its door. Its packages come
   // from requires; the install key fetches three files from github.com/Jeboaa/kitap-kurdu at a fixed commit,
